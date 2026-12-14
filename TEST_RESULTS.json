@@ -1,0 +1,19 @@
+{
+  "passed": [
+    "Arabic homepage",
+    "English language and LTR",
+    "Course catalog, category filter, search",
+    "Teacher list and profile",
+    "Course details and unauthenticated route guard",
+    "Student login, enrollment, lesson completion, dashboard progress",
+    "Teacher login and course creation reflected in catalog",
+    "Teacher course edit",
+    "Admin login, enrollment visibility and course deletion",
+    "Registration",
+    "Storage service writes correct persisted state (injected test storage)",
+    "Responsive homepage: 390, 768, 1024, 1440 px, no horizontal overflow",
+    "No uncaught browser errors in tested workflows",
+    "Local HTTP server responds with HTML, JS, React runtime and logo"
+  ],
+  "limitations": "Browser navigation policy blocked localhost/file URL. Standalone HTML executed via Chromium set_content, with in-memory localStorage stand-in. Standard Vite dependency installation/build untested."
+}

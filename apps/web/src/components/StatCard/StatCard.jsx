@@ -1,0 +1,1 @@
+import React from 'react';import {Icon} from '../common/UI.jsx';export default function StatCard({icon,label,value,tone='purple'}){return <div className="stat-card"><span className={'stat-icon '+tone}><Icon name={icon} size={23}/></span><div><span className="muted">{label}</span><strong>{value}</strong></div></div>}
